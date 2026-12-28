@@ -74,18 +74,12 @@
 </tr>
 </table>
 
-<details>
-<summary><b>Four more wins</b></summary>
-<br>
-
 | Project | What it does | Award |
 | :-- | :-- | :-- |
 | **[FitCheck](https://github.com/HackedRico/FitCheck)** | Scans a garment and tells you BUY, SKIP or TRY-WITH, based on your closet, the weather and your calendar. | **Best Use of Open-Source AI**<br>Hacktoberfest UMD 2026 |
 | **[Mayday](https://github.com/israelo19/mayday)** | Walks a bystander through first aid by voice and phone camera until the ambulance arrives. | **SpaceXAI challenge, Grok API**<br>HopHacks 2026 |
 | **[PoliSwipe](https://github.com/HackedRico/PoliSwipe)** | Turns real local bills and rallies into swipe cards, and drafts the email to your representative. | **Governance and Accessibility track**<br>Anthropic x UMD 2026 |
 | **[StudentOS](https://github.com/HackedRico/StudentOS)** | Combines your schedule, deadlines, email and notes, and tells you what to do next. | **Winner**<br>hackUMBC Mini 2026 |
-
-</details>
 
 <!---
 ![](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
