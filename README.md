@@ -1,11 +1,9 @@
-# 👾 Hello! I'm Ricky,
+# Hello! I'm Ricky
 
 <!--
 ### 🌌 Overview
 ---
 -->
-
-<div align="center">
 
 <!-- 
 ![Profile-View-Count](https://komarev.com/ghpvc/?username=HackedRico&color=blueviolet&style=for-the-badge)
@@ -16,16 +14,12 @@
 
 <!-- ![](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif) -->
 
-### 🧑‍💻 About Me
-
-</div>
-
   <!--
 - 🐢 I'm a Senior at the University of Maryland (UMD), majoring in Computer Science - Cybersecurity and minoring in Business
   -->
-- 🔒 Driven by a deep passion for Cybersecurity, I'm dedicated to continuously growing and contributing in this field throughout my career.
-- 🤖 Building AI systems for cybersecurity: securing with AI, and securing AI itself.
-- 🛠️ 8x hackathon winner and ambitious builder, always shipping the next idea.
+**I build AI systems for cybersecurity: securing with AI, and securing AI itself.**
+
+Apache CALDERA PPMC member and committer. 8 hackathon wins across 7 projects.
 
 <!--
 - 🛠️ I'm tackling challenges on HackTheBox, CTFs, and LeetCode to hone my skills
@@ -34,38 +28,32 @@
 -->
 
 
-<div align="center">
+### Open source
 
-![](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
+- **[Apache CALDERA (Incubating)](https://github.com/apache/caldera)**. I maintain this adversary emulation platform, which has 7,600+ stars, and I supported its move into the Apache Incubator.
+- **[CALDERA MCP plugin](https://github.com/mitre/mcp)**, top contributor. It lets LLM agents plan and run adversary emulation in CALDERA.
+- **[MITRE ATT&CK Evaluations](https://github.com/attackevals/ael)**. I build the ranges and detection infrastructure the evaluations run on.
+- **Upstream.** I reported bugs and proposed fixes to HashiCorp CDKTF, Ansible, the Terraform VirtualBox provider, and Claude Code.
 
-  
-### 🚀 Projects
+### Hackathon wins
 
-</div>
+- **[NARA](https://github.com/HackedRico/obv-nara-box)**: AI CLI that scans a codebase and runs the attack chain in a Docker sandbox.<br>
+  *Bitcamp 2026, two awards: Best Champion of Open Source and Neelbauer Agentic Revolution*
+- **[ThreatViz Defend](https://github.com/HackedRico/threat-viz-defend)**: draws your code as a live threat model, then quizzes you until you can defend it.<br>
+  *hackUMBC 2026, Best Use of DigitalOcean and runner-up Cybersecurity Application*
+- **[Lilo](https://github.com/HackedRico/lilo-companion)**: desktop companion that ties each CS lecture to a real job posting and coaches you to the offer.<br>
+  *LILO Hackathon 2026, first place overall*
 
-**🏆 Hackathon wins**
+<details>
+<summary><b>Four more wins</b></summary>
+<br>
 
-- **[Lilo](https://github.com/HackedRico/lilo-companion)**, LILO Hackathon 2026: first place overall
-  - An AI desktop companion that ties each CS lecture to a real job posting, coaches you through practice problems only up to a limit you set, and cites every interview note it surfaces.
-- **[NARA](https://github.com/HackedRico/obv-nara-box)**, Bitcamp 2026: Best Champion of Open Source, Neelbauer Agentic Revolution Award
-  - An AI security-testing CLI that scans a codebase, plans a chain from the findings, and runs it against an isolated Docker sandbox, streaming the whole run live.
-- **[ThreatViz Defend](https://github.com/HackedRico/threat-viz-defend)**, hackUMBC 2026: Best Use of DigitalOcean, runner-up Cybersecurity Application
-  - Reads your code, draws it as a threat model, and quizzes you until you can defend the design at a whiteboard, keeping the map current as your coding agent works.
-- **[FitCheck](https://github.com/HackedRico/FitCheck)**, Hacktoberfest UMD 2026: Best Use of Open-Source AI
-  - Point your phone at a garment or paste a shop link and get a BUY, SKIP or TRY-WITH verdict weighed against your closet, the week's weather and your calendar, then see it on you.
-- **[Mayday](https://github.com/israelo19/mayday)**, HopHacks 2026: SpaceXAI challenge, Grok API
-  - An AI emergency-response coach that triages by voice, watches through the phone camera, and walks a bystander through first-aid steps until the ambulance arrives.
-- **[PoliSwipe](https://github.com/HackedRico/PoliSwipe)**, Anthropic x UMD 2026: Governance and Accessibility track
-  - A swipe-card app that turns civic engagement into a feed of real local bills and rallies, each tied to a real representative, with Claude drafting your email or answering questions in plain language.
-- **[StudentOS](https://github.com/HackedRico/StudentOS)**, hackUMBC Mini 2026: winner
-  - An AI student command center that unifies your schedule, deadlines, email, calendar and notes to tell you what to do next, draft emails, and generate flashcards and quizzes.
+- **[FitCheck](https://github.com/HackedRico/FitCheck)**: scan a garment and get a BUY, SKIP or TRY-WITH verdict. *Hacktoberfest UMD 2026, Best Use of Open-Source AI*
+- **[Mayday](https://github.com/israelo19/mayday)**: coaches a bystander through first aid by voice and camera. *HopHacks 2026, SpaceXAI challenge*
+- **[PoliSwipe](https://github.com/HackedRico/PoliSwipe)**: swipe through real local bills and email your representative. *Anthropic x UMD 2026, Governance and Accessibility track*
+- **[StudentOS](https://github.com/HackedRico/StudentOS)**: ranks your deadlines, email and notes into what to do next. *hackUMBC Mini 2026, winner*
 
-**🔓 Open source**
-
-- [CALDERA MCP plugin](https://github.com/mitre/mcp): developed additional features for and maintained the MCP plugin that lets LLM agents plan and run adversary emulation in CALDERA.
-- [Apache CALDERA (Incubating)](https://github.com/apache/caldera): supported the move into the Apache Incubator, and now actively maintain it as a PPMC member and committer.
-- [MITRE ATT&CK Evaluations](https://github.com/attackevals/ael): building the ranges and detection infrastructure the evaluations run on.
-- Also reported bugs and proposed fixes to HashiCorp CDKTF, Ansible, the Terraform VirtualBox provider, and Claude Code, to list a few.
+</details>
 
 <!---
 ![](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
@@ -82,15 +70,6 @@
 ![Language Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=hackedrico&theme=nightowl&hide_border=true&layout=compact)
 
 -->
-
-<div align="center">
-
-![](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
-
-### ⭐ If you found anything helpful, consider starring a repo!<br>
-Feel free to open an issue or submit a PR. Contributions are always welcome.
-
-</div>
 
 <!-- - 🎓 My private repositories contain UMD course projects (Object-Oriented Java, Computer Architecture, Computer Paradigms), along with research and MVP development for organization-affiliated projects. --> 
 <!-- - 🚀 Research and development of MVPs will be made public upon completion and approval. -->
