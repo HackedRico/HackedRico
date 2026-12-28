@@ -42,10 +42,28 @@
 
 </div>
 
-- [Apache CALDERA (Incubating)](https://github.com/apache/caldera): supported the move into the Apache Incubator, and now actively maintain it as a PPMC member and committer.
-- [CALDERA MCP plugin](https://github.com/mitre/mcp): developed additional features for and maintained the MCP plugin that lets LLM agents plan and run adversary emulation in CALDERA.
-- [MITRE ATT&CK Evaluations](https://github.com/attackevals/ael): building the ranges and detection infrastructure the evaluations run on.
-- Also reported bugs and proposed fixes to HashiCorp CDKTF, Ansible, the Terraform VirtualBox provider, and Claude Code, to list a few.
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/apache/caldera"><img src="assets/caldera.png" alt="CALDERA logo"></a>
+<h4><a href="https://github.com/apache/caldera">Apache CALDERA (Incubating)</a></h4>
+<p>Supported the move into the Apache Incubator, and now actively maintain it as a PPMC member and committer.</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/mitre/mcp"><img src="assets/caldera-mcp.png" alt="CALDERA MCP plugin main screen"></a>
+<h4><a href="https://github.com/mitre/mcp">CALDERA MCP plugin</a></h4>
+<p>Developed additional features for and maintained the MCP plugin that lets LLM agents plan and run adversary emulation in CALDERA.</p>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/attackevals/ael"><img src="assets/attack-evaluations.png" alt="MITRE ATT&amp;CK Evaluations logo"></a>
+<h4><a href="https://github.com/attackevals/ael">MITRE ATT&amp;CK Evaluations</a></h4>
+<p>Building the ranges and detection infrastructure the evaluations run on.</p>
+</td>
+</tr>
+</table>
+
+> [!IMPORTANT]
+> Also reported bugs and proposed fixes to **HashiCorp CDKTF**, **Ansible**, the **Terraform VirtualBox provider**, and **Claude Code**, to list a few.
 
 <div align="center">
 
