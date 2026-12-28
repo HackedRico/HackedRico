@@ -62,7 +62,6 @@
 </tr>
 </table>
 
-> [!IMPORTANT]
 > Also reported bugs and proposed fixes to **HashiCorp CDKTF**, **Ansible**, the **Terraform VirtualBox provider**, and **Claude Code**, to list a few.
 
 <div align="center">
