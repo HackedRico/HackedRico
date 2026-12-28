@@ -44,28 +44,46 @@
 
 **🔓 Open source**
 
-- **[Apache CALDERA (Incubating)](https://github.com/apache/caldera)**. PPMC member and committer on this adversary emulation platform with 7,600+ stars. I supported its move into the Apache Incubator.
-- **[CALDERA MCP plugin](https://github.com/mitre/mcp)**, top contributor. It lets LLM agents plan and run adversary emulation in CALDERA.
-- **[MITRE ATT&CK Evaluations](https://github.com/attackevals/ael)**. I build the ranges and detection infrastructure the evaluations run on.
-- **Upstream.** I reported bugs and proposed fixes to HashiCorp CDKTF, Ansible, the Terraform VirtualBox provider, and Claude Code.
+- [Apache CALDERA (Incubating)](https://github.com/apache/caldera): supported the move into the Apache Incubator, and now actively maintain it as a PPMC member and committer.
+- [CALDERA MCP plugin](https://github.com/mitre/mcp): developed additional features for and maintained the MCP plugin that lets LLM agents plan and run adversary emulation in CALDERA.
+- [MITRE ATT&CK Evaluations](https://github.com/attackevals/ael): building the ranges and detection infrastructure the evaluations run on.
+- Also reported bugs and proposed fixes to HashiCorp CDKTF, Ansible, the Terraform VirtualBox provider, and Claude Code, to list a few.
 
 **🏆 Hackathon wins**
 
-- **[NARA](https://github.com/HackedRico/obv-nara-box)**: AI CLI that scans a codebase and runs the attack chain in a Docker sandbox.<br>
-  *Bitcamp 2026, two awards: Best Champion of Open Source and Neelbauer Agentic Revolution*
-- **[ThreatViz Defend](https://github.com/HackedRico/threat-viz-defend)**: draws your code as a live threat model, then quizzes you until you can defend it.<br>
-  *hackUMBC 2026, Best Use of DigitalOcean and runner-up Cybersecurity Application*
-- **[Lilo](https://github.com/HackedRico/lilo-companion)**: desktop companion that ties each CS lecture to a real job posting and coaches you to the offer.<br>
-  *LILO Hackathon 2026, first place overall*
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://www.youtube.com/watch?v=a8ESQUSft0c"><img src="https://img.youtube.com/vi/a8ESQUSft0c/maxresdefault.jpg" alt="NARA demo video"></a>
+<h4><a href="https://github.com/HackedRico/obv-nara-box">NARA</a></h4>
+<p>Finds the security holes in a codebase, then attacks them in a Docker sandbox while you watch.</p>
+<p>🏆 <b>Best Champion of Open Source, Neelbauer Agentic Revolution Award</b><br><sub>Bitcamp 2026</sub></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.youtube.com/watch?v=0jWPZnt6eMM"><img src="https://img.youtube.com/vi/0jWPZnt6eMM/maxresdefault.jpg" alt="ThreatViz Defend demo video"></a>
+<h4><a href="https://github.com/HackedRico/threat-viz-defend">ThreatViz Defend</a></h4>
+<p>Draws your code as a threat model, then quizzes you until you can defend the design.</p>
+<p>🏆 <b>Best Use of DigitalOcean, runner-up Cybersecurity Application</b><br><sub>hackUMBC 2026</sub></p>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.youtube.com/watch?v=WbIb-SBFMYU"><img src="https://img.youtube.com/vi/WbIb-SBFMYU/maxresdefault.jpg" alt="Lilo demo video"></a>
+<h4><a href="https://github.com/HackedRico/lilo-companion">Lilo</a></h4>
+<p>Ties each CS lecture to a real job posting, and coaches you through practice problems.</p>
+<p>🏆 <b>First place overall</b><br><sub>LILO Hackathon 2026</sub></p>
+</td>
+</tr>
+</table>
 
 <details>
 <summary><b>Four more wins</b></summary>
 <br>
 
-- **[FitCheck](https://github.com/HackedRico/FitCheck)**: scan a garment and get a BUY, SKIP or TRY-WITH verdict. *Hacktoberfest UMD 2026, Best Use of Open-Source AI*
-- **[Mayday](https://github.com/israelo19/mayday)**: coaches a bystander through first aid by voice and camera. *HopHacks 2026, SpaceXAI challenge*
-- **[PoliSwipe](https://github.com/HackedRico/PoliSwipe)**: swipe through real local bills and email your representative. *Anthropic x UMD 2026, Governance and Accessibility track*
-- **[StudentOS](https://github.com/HackedRico/StudentOS)**: ranks your deadlines, email and notes into what to do next. *hackUMBC Mini 2026, winner*
+| Project | What it does | Award |
+| :-- | :-- | :-- |
+| **[FitCheck](https://github.com/HackedRico/FitCheck)** | Scans a garment and tells you BUY, SKIP or TRY-WITH, based on your closet, the weather and your calendar. | **Best Use of Open-Source AI**<br>Hacktoberfest UMD 2026 |
+| **[Mayday](https://github.com/israelo19/mayday)** | Walks a bystander through first aid by voice and phone camera until the ambulance arrives. | **SpaceXAI challenge, Grok API**<br>HopHacks 2026 |
+| **[PoliSwipe](https://github.com/HackedRico/PoliSwipe)** | Turns real local bills and rallies into swipe cards, and drafts the email to your representative. | **Governance and Accessibility track**<br>Anthropic x UMD 2026 |
+| **[StudentOS](https://github.com/HackedRico/StudentOS)** | Combines your schedule, deadlines, email and notes, and tells you what to do next. | **Winner**<br>hackUMBC Mini 2026 |
 
 </details>
 
