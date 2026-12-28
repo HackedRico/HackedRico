@@ -52,7 +52,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/mitre/mcp"><img src="assets/caldera-mcp.png" alt="CALDERA MCP plugin main screen"></a>
 <h4><a href="https://github.com/mitre/mcp">CALDERA MCP plugin</a></h4>
-<p>Developed additional features for and maintained the MCP plugin that lets LLM agents plan and run adversary emulation in CALDERA.</p>
+<p>Top contributor. Built the chat workflows and multi-server MCP support, and maintain the CTI ingestion that lets LLM agents turn threat reports into adversary emulation in CALDERA.</p>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/attackevals/ael"><img src="assets/attack-evaluations.png" alt="MITRE ATT&amp;CK Evaluations logo"></a>
