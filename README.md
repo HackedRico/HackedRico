@@ -1,4 +1,4 @@
-# Hello! I'm Ricky
+# 👾 Hello! I'm Ricky
 
 <!--
 ### 🌌 Overview
@@ -14,12 +14,18 @@
 
 <!-- ![](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif) -->
 
+<div align="center">
+
+### 🧑‍💻 About Me
+
+</div>
+
   <!--
 - 🐢 I'm a Senior at the University of Maryland (UMD), majoring in Computer Science - Cybersecurity and minoring in Business
   -->
-**I build AI systems for cybersecurity: securing with AI, and securing AI itself.**
-
-Apache CALDERA PPMC member and committer. 8 hackathon wins across 7 projects.
+- 🔒 Driven by a deep passion for Cybersecurity, I'm dedicated to continuously growing and contributing in this field throughout my career.
+- 🤖 Building AI systems for cybersecurity: securing with AI, and securing AI itself.
+- 🛠️ 8x hackathon winner and ambitious builder, always shipping the next idea.
 
 <!--
 - 🛠️ I'm tackling challenges on HackTheBox, CTFs, and LeetCode to hone my skills
@@ -28,14 +34,22 @@ Apache CALDERA PPMC member and committer. 8 hackathon wins across 7 projects.
 -->
 
 
-### Open source
+<div align="center">
 
-- **[Apache CALDERA (Incubating)](https://github.com/apache/caldera)**. I maintain this adversary emulation platform, which has 7,600+ stars, and I supported its move into the Apache Incubator.
+![](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
+
+### 🚀 Projects
+
+</div>
+
+**🔓 Open source**
+
+- **[Apache CALDERA (Incubating)](https://github.com/apache/caldera)**. PPMC member and committer on this adversary emulation platform with 7,600+ stars. I supported its move into the Apache Incubator.
 - **[CALDERA MCP plugin](https://github.com/mitre/mcp)**, top contributor. It lets LLM agents plan and run adversary emulation in CALDERA.
 - **[MITRE ATT&CK Evaluations](https://github.com/attackevals/ael)**. I build the ranges and detection infrastructure the evaluations run on.
 - **Upstream.** I reported bugs and proposed fixes to HashiCorp CDKTF, Ansible, the Terraform VirtualBox provider, and Claude Code.
 
-### Hackathon wins
+**🏆 Hackathon wins**
 
 - **[NARA](https://github.com/HackedRico/obv-nara-box)**: AI CLI that scans a codebase and runs the attack chain in a Docker sandbox.<br>
   *Bitcamp 2026, two awards: Best Champion of Open Source and Neelbauer Agentic Revolution*
@@ -70,6 +84,14 @@ Apache CALDERA PPMC member and committer. 8 hackathon wins across 7 projects.
 ![Language Stats](https://github-readme-stats.vercel.app/api/top-langs/?username=hackedrico&theme=nightowl&hide_border=true&layout=compact)
 
 -->
+
+<div align="center">
+
+![](https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif)
+
+⭐ **Found something helpful?** Star the repo, open an issue, or send a PR.
+
+</div>
 
 <!-- - 🎓 My private repositories contain UMD course projects (Object-Oriented Java, Computer Architecture, Computer Paradigms), along with research and MVP development for organization-affiliated projects. --> 
 <!-- - 🚀 Research and development of MVPs will be made public upon completion and approval. -->
